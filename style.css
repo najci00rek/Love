@@ -1,0 +1,3545 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&display=swap');
+
+
+*{
+
+box-sizing:border-box;
+
+}
+
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+
+
+body{
+
+margin:0;
+
+background:#000;
+
+color:white;
+
+font-family:'Playfair Display',serif;
+
+overflow-x:hidden;
+
+}
+
+
+
+
+
+/* =====================
+PIN
+===================== */
+
+
+.login-screen{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:center;
+
+
+position:relative;
+
+overflow:hidden;
+
+
+
+background:
+
+radial-gradient(circle,
+
+#9b376d,
+
+#050005 70%);
+
+
+
+transition:1s;
+
+}
+
+
+
+.big-heart{
+
+
+font-size:90px;
+
+
+filter:
+
+drop-shadow(0 0 25px #ff69b4);
+
+
+animation:pulse 1.5s infinite;
+
+
+}
+
+
+
+@keyframes pulse{
+
+
+50%{
+
+transform:scale(1.15);
+
+}
+
+
+}
+
+
+
+
+.login-screen h1{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:65px;
+
+
+font-weight:400;
+
+
+color:#ffb6d9;
+
+
+text-shadow:
+
+0 0 20px pink;
+
+
+margin:10px;
+
+
+}
+
+
+
+
+
+.login-screen p{
+
+
+text-align:center;
+
+
+letter-spacing:2px;
+
+
+color:#ffd1e5;
+
+
+}
+
+
+
+
+
+
+.dots{
+
+
+display:flex;
+
+gap:12px;
+
+margin:25px;
+
+}
+
+
+
+.dots span{
+
+
+width:15px;
+
+height:15px;
+
+border-radius:50%;
+
+
+background:#6b3652;
+
+
+}
+
+
+
+.dots span.on{
+
+
+background:#ff69b4;
+
+
+box-shadow:
+
+0 0 15px pink;
+
+
+}
+
+
+
+
+
+
+
+.keyboard{
+
+
+display:grid;
+
+grid-template-columns:repeat(3,75px);
+
+
+gap:15px;
+
+
+}
+
+
+
+.keyboard button{
+
+
+height:65px;
+
+
+border-radius:50%;
+
+
+border:1px solid rgba(255,255,255,.2);
+
+
+background:
+
+rgba(255,105,180,.25);
+
+
+
+color:white;
+
+
+font-size:25px;
+
+
+backdrop-filter:blur(10px);
+
+
+
+box-shadow:
+
+0 0 20px rgba(255,105,180,.5);
+
+
+
+}
+
+
+
+
+.keyboard button:active{
+
+
+transform:scale(.9);
+
+
+}
+
+
+
+
+
+
+/* SERCA PIN */
+
+
+.fall-heart{
+
+
+position:absolute;
+
+
+top:-50px;
+
+
+color:#ff69b4;
+
+
+font-size:25px;
+
+
+opacity:.8;
+
+
+animation:fall 10s linear infinite;
+
+
+}
+
+
+
+.fall-heart:nth-child(1){
+
+left:5%;
+
+animation-duration:8s;
+
+}
+
+
+.fall-heart:nth-child(2){
+
+left:20%;
+
+animation-duration:12s;
+
+}
+
+
+.fall-heart:nth-child(3){
+
+left:35%;
+
+animation-duration:10s;
+
+}
+
+
+.fall-heart:nth-child(4){
+
+left:55%;
+
+animation-duration:14s;
+
+}
+
+
+.fall-heart:nth-child(5){
+
+left:70%;
+
+animation-duration:9s;
+
+}
+
+
+.fall-heart:nth-child(6){
+
+left:85%;
+
+animation-duration:13s;
+
+}
+
+
+
+
+@keyframes fall{
+
+
+to{
+
+
+transform:translateY(110vh) rotate(360deg);
+
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* =====================
+HISTORIA PO PIN
+===================== */
+
+
+.history{
+
+
+display:none;
+
+
+height:100vh;
+
+
+position:relative;
+
+
+overflow:hidden;
+
+
+align-items:center;
+
+
+justify-content:center;
+
+
+text-align:center;
+
+
+
+
+background:
+
+
+linear-gradient(
+
+rgba(0,0,0,.5),
+
+rgba(80,0,50,.55)
+
+),
+
+
+url("./zdjecia/tlo.jpg");
+
+
+
+background-size:cover;
+
+
+background-position:center;
+
+
+}
+
+
+
+
+
+.history-box{
+
+
+position:relative;
+
+
+z-index:5;
+
+
+padding:30px;
+
+
+}
+
+
+
+
+
+.history-box h1{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:75px;
+
+
+font-weight:400;
+
+
+color:#ffb6d9;
+
+
+text-shadow:
+
+
+0 0 20px pink;
+
+
+}
+
+
+
+.history-box h2{
+
+
+font-size:32px;
+
+
+letter-spacing:3px;
+
+
+}
+
+
+
+.quote{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:38px;
+
+
+max-width:550px;
+
+
+color:#ffe6f2;
+
+
+text-shadow:
+
+0 0 15px pink;
+
+
+}
+
+
+
+.date{
+
+
+font-size:40px;
+
+
+}
+
+
+
+.date span{
+
+
+color:#ff69b4;
+
+
+}
+
+
+
+
+
+
+.history button{
+
+
+margin-top:40px;
+
+
+padding:18px 45px;
+
+
+border:none;
+
+
+border-radius:50px;
+
+
+
+background:
+
+linear-gradient(
+
+135deg,
+
+#ff69b4,
+
+#ff1493
+
+);
+
+
+
+color:white;
+
+
+font-weight:bold;
+
+
+box-shadow:
+
+0 0 30px pink;
+
+
+}
+
+
+
+
+
+
+
+/* LISTKI */
+
+
+.leaf{
+
+
+position:absolute;
+
+
+top:-50px;
+
+
+font-size:25px;
+
+
+animation:leafFall 12s linear infinite;
+
+
+}
+
+
+
+.leaf:nth-child(1){
+
+left:5%;
+
+}
+
+.leaf:nth-child(2){
+
+left:20%;
+
+animation-duration:15s;
+
+}
+
+
+.leaf:nth-child(3){
+
+left:35%;
+
+animation-duration:10s;
+
+}
+
+
+.leaf:nth-child(4){
+
+left:55%;
+
+animation-duration:13s;
+
+}
+
+
+.leaf:nth-child(5){
+
+left:75%;
+
+animation-duration:9s;
+
+}
+
+
+.leaf:nth-child(6){
+
+left:90%;
+
+}
+
+
+
+
+@keyframes leafFall{
+
+
+to{
+
+transform:translateY(110vh) rotate(360deg);
+
+}
+
+
+}
+
+
+
+
+
+
+/* =====================
+LICZNIK
+===================== */
+
+
+
+.story{
+
+
+display:none;
+
+
+min-height:100vh;
+
+
+padding:80px 20px;
+
+
+
+text-align:center;
+
+
+
+background:
+
+radial-gradient(
+
+circle at center,
+
+#8f145b 0%,
+
+#3a0528 35%,
+
+#080008 75%
+
+);
+
+
+
+position:relative;
+
+
+}
+
+
+
+
+
+
+.counter-area{
+
+
+position:relative;
+
+
+z-index:3;
+
+
+}
+
+
+
+
+
+.main-days span{
+
+
+font-size:130px;
+
+
+font-weight:bold;
+
+
+text-shadow:
+
+
+0 0 25px pink;
+
+
+}
+
+
+
+
+.main-days p{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:40px;
+
+
+color:#ffd1e5;
+
+
+}
+
+
+
+
+
+
+
+.small-counter{
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+gap:80px;
+
+
+margin-top:60px;
+
+
+}
+
+
+
+.small-counter strong{
+
+
+font-size:60px;
+
+
+color:#ffb6d9;
+
+
+text-shadow:
+
+0 0 20px pink;
+
+
+}
+
+
+
+.small-counter p{
+
+
+font-size:18px;
+
+
+}
+
+
+
+
+
+
+.story h3{
+
+    font-family:'Great Vibes',cursive;
+
+
+    font-size:45px;
+
+
+    color:#ff9dcc;
+
+
+    font-weight:400;
+
+
+    text-shadow:
+
+    0 0 20px pink;
+
+
+}
+
+
+
+
+.story h2{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:65px;
+
+
+color:#ffb6d9;
+
+
+}
+
+
+
+
+
+
+
+.story-text{
+
+    max-width:750px;
+
+    margin:50px auto 0;
+
+
+    font-family:'Playfair Display',serif;
+
+
+    font-size:21px;
+
+
+    line-height:2;
+
+
+    color:#ffeaf5;
+
+
+    text-shadow:
+
+    0 0 12px rgba(255,105,180,.5);
+
+
+    animation:storyAppear 2s ease;
+
+}
+
+.story-text p{
+
+    margin:35px auto;
+
+
+    position:relative;
+
+
+}
+
+
+
+.story-text p::before{
+
+
+    content:"♥";
+
+
+    color:#ff69b4;
+
+
+    margin-right:12px;
+
+
+    font-size:18px;
+
+
+    text-shadow:0 0 15px pink;
+
+
+}
+
+
+
+
+@keyframes storyAppear{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+
+
+/* LISTKI NA CAŁEJ STRONIE */
+
+
+.story-leaves{
+
+
+position:fixed;
+
+
+top:0;
+
+
+left:0;
+
+
+width:100%;
+
+
+height:100vh;
+
+
+pointer-events:none;
+
+
+z-index:10;
+
+
+}
+
+
+
+
+
+
+
+.memories{
+
+
+display:flex;
+
+
+gap:30px;
+
+
+justify-content:center;
+
+
+flex-wrap:wrap;
+
+
+margin-top:50px;
+
+
+}
+
+
+
+.memories img{
+
+
+width:250px;
+
+
+border-radius:20px;
+
+
+}
+
+/* =====================
+WSPOMNIENIA
+===================== */
+
+
+.memories-section{
+
+    margin-top:100px;
+
+    padding:40px 10px;
+
+}
+
+
+
+.memories-section h3{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    color:#ff9dcc;
+
+    text-shadow:0 0 20px pink;
+
+}
+
+
+
+.memories-section h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    color:white;
+
+    margin-bottom:60px;
+
+}
+
+
+
+
+.memories{
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(3,1fr);
+
+
+    gap:40px;
+
+
+    max-width:1100px;
+
+
+    margin:auto;
+
+
+}
+
+
+
+
+
+.memory{
+
+
+    text-align:center;
+
+
+    transition:.4s;
+
+
+}
+
+
+
+
+
+.memory img{
+
+    width:100%;
+
+    height:auto;
+
+    max-height:600px;
+
+    object-fit:contain;
+
+    border-radius:25px;
+
+
+    background:rgba(0,0,0,.3);
+
+
+    padding:8px;
+
+
+    box-shadow:
+
+    0 0 25px rgba(255,105,180,.5);
+
+
+    transition:.4s;
+
+}
+
+
+
+
+
+.memory:hover{
+
+
+    transform:translateY(-10px);
+
+
+}
+
+
+
+
+
+.memory img:hover{
+
+
+    transform:scale(1.05);
+
+
+}
+
+
+
+
+
+.memory p{
+
+
+    margin-top:20px;
+
+
+    font-family:'Playfair Display',serif;
+
+
+    font-size:20px;
+
+
+    color:#ffe6f2;
+
+
+}
+
+/* =====================
+KAMIENIE MILOWE
+===================== */
+
+
+.milestones{
+
+    margin-top:120px;
+
+    padding:50px 20px;
+
+}
+
+
+
+.milestones h3{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#ff9dcc;
+
+    text-shadow:0 0 20px pink;
+
+}
+
+
+
+.milestones h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    color:white;
+
+    margin-bottom:80px;
+
+}
+
+
+
+
+.timeline{
+
+
+    position:relative;
+
+    max-width:900px;
+
+    margin:auto;
+
+
+}
+
+
+
+.timeline::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    left:50%;
+
+
+    transform:translateX(-50%);
+
+
+    width:3px;
+
+
+    height:100%;
+
+
+    background:#ff69b4;
+
+
+    box-shadow:0 0 20px pink;
+
+
+}
+
+
+
+
+
+.milestone{
+
+
+    width:50%;
+
+
+    padding:30px;
+
+
+    position:relative;
+
+
+}
+
+
+
+.milestone:nth-child(odd){
+
+
+    left:0;
+
+
+    text-align:right;
+
+
+}
+
+
+
+.milestone:nth-child(even){
+
+
+    left:50%;
+
+
+}
+
+
+
+
+
+.dot{
+
+
+    position:absolute;
+
+
+    top:45px;
+
+
+    width:22px;
+
+
+    height:22px;
+
+
+    background:#ff69b4;
+
+
+    border-radius:50%;
+
+
+    box-shadow:
+
+    0 0 20px pink;
+
+
+}
+
+
+
+
+.milestone:nth-child(odd) .dot{
+
+
+    right:-11px;
+
+
+}
+
+
+
+
+.milestone:nth-child(even) .dot{
+
+
+    left:-11px;
+
+
+}
+
+
+
+
+
+.milestone-content{
+
+
+    background:rgba(255,105,180,.12);
+
+
+    padding:25px;
+
+
+    border-radius:25px;
+
+
+    backdrop-filter:blur(5px);
+
+
+}
+
+
+
+
+.milestone-content span{
+
+
+    color:#ffb6d9;
+
+
+    font-size:22px;
+
+
+}
+
+
+
+
+.milestone-content h4{
+
+
+    font-size:30px;
+
+
+    margin:15px 0;
+
+
+    color:white;
+
+
+}
+
+
+
+
+.milestone-content p{
+
+
+    color:#ffe6f2;
+
+
+    line-height:1.6;
+
+
+}
+
+
+
+
+/* POPUP Z LISTEM */
+
+.popup{
+
+display:none;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.75);
+
+backdrop-filter:blur(8px);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+animation:fadeIn .4s;
+
+}
+
+
+
+.popup-content{
+
+position:relative;
+
+width:min(90%,700px);
+
+max-height:80vh;
+
+overflow-y:auto;
+
+background:#fff7fb;
+
+padding:40px;
+
+border-radius:25px;
+
+box-shadow:0 0 40px rgba(255,105,180,.5);
+
+color:#4a1230;
+
+font-family:'Playfair Display',serif;
+
+animation:popup .4s;
+
+}
+
+
+
+.close{
+
+position:absolute;
+
+top:15px;
+
+right:20px;
+
+font-size:35px;
+
+cursor:pointer;
+
+color:#ff1493;
+
+}
+
+
+
+.close:hover{
+
+transform:scale(1.2);
+
+}
+
+
+
+.letter-text{
+
+margin-top:20px;
+
+font-size:20px;
+
+line-height:1.8;
+
+white-space:pre-line;
+
+}
+
+
+
+.envelope{
+
+width:120px;
+
+height:90px;
+
+margin:40px auto;
+
+border-radius:20px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:55px;
+
+cursor:pointer;
+
+background:linear-gradient(135deg,#ff69b4,#ff1493);
+
+box-shadow:0 0 30px rgba(255,105,180,.6);
+
+transition:.3s;
+
+}
+
+
+
+.envelope:hover{
+
+transform:scale(1.08);
+
+}
+
+
+
+@keyframes popup{
+
+from{
+
+transform:translateY(40px);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/* KONIEC STRONY */
+
+.ending{
+
+    text-align:center;
+
+    padding:140px 20px;
+
+}
+
+
+
+.ending h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:65px;
+
+    color:#ffb6d9;
+
+    text-shadow:0 0 20px #ff69b4;
+
+}
+
+
+
+.ending p{
+
+    color:#ffe6f2;
+
+    font-size:22px;
+
+    max-width:700px;
+
+    margin:25px auto;
+
+    line-height:1.8;
+
+}
+
+
+
+.ending h3{
+
+    margin-top:50px;
+
+    color:white;
+
+    font-size:42px;
+
+}
+
+
+
+.date{
+
+    color:#ff9dcc;
+
+    font-size:24px;
+
+    margin-bottom:60px;
+
+}
+
+
+
+.close-story{
+
+    padding:18px 35px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 0 30px rgba(255,105,180,.5);
+
+}
+
+
+
+.close-story:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+#fadeScreen{
+
+    position:fixed;
+
+    inset:0;
+
+    background:black;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:1.5s;
+
+    z-index:99999;
+
+}
+
+
+
+#fadeScreen.show{
+
+    opacity:1;
+
+}
+
+/* POŻEGNANIE */
+
+#goodbyeScreen{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#000;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:1.5s;
+
+    z-index:999999;
+
+}
+
+#goodbyeScreen.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.goodbye-content{
+
+    text-align:center;
+
+    color:white;
+
+    animation:fadeUp 1.2s;
+
+}
+
+.heart-big{
+
+    font-size:90px;
+
+    animation:pulse 2s infinite;
+
+}
+
+.goodbye-content h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:75px;
+
+    color:#ff7ebd;
+
+    margin:20px 0;
+
+}
+
+.goodbye-content h2{
+
+    color:#ffd6eb;
+
+    font-size:42px;
+
+}
+
+.goodbye-content h3{
+
+    margin-top:30px;
+
+    color:#ff9dcc;
+
+}
+
+.goodbye-content p{
+
+    font-size:24px;
+
+    line-height:1.8;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+@media(max-width:700px){
+
+
+
+.timeline::before{
+
+
+left:15px;
+
+
+}
+
+
+
+
+.milestone,
+.milestone:nth-child(even),
+.milestone:nth-child(odd){
+
+
+width:100%;
+
+
+left:0;
+
+
+padding-left:50px;
+
+
+text-align:left;
+
+
+}
+
+
+
+.milestone .dot,
+.milestone:nth-child(odd) .dot,
+.milestone:nth-child(even) .dot{
+
+
+left:4px;
+
+
+}
+
+
+
+}
+
+/* przejście do historii */
+
+
+.history.leave-history{
+
+
+animation:closeHistory 1.2s ease forwards;
+
+
+}
+
+
+
+@keyframes closeHistory{
+
+
+0%{
+
+opacity:1;
+
+transform:scale(1);
+
+}
+
+
+100%{
+
+opacity:0;
+
+transform:scale(1.08);
+
+filter:blur(10px);
+
+}
+
+
+}
+
+
+
+
+.story.show-story{
+
+
+animation:openStory 1.5s ease;
+
+
+}
+
+
+
+@keyframes openStory{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(80px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+/* GŁÓWNE ZDJĘCIE POD LICZNIKIEM */
+
+
+.main-photo{
+
+    margin:70px auto 0;
+
+    text-align:center;
+
+}
+
+
+
+.main-photo img{
+
+
+    width:min(90%,500px);
+
+
+    height:auto;
+
+
+    border-radius:30px;
+
+
+    padding:8px;
+
+
+    background:rgba(255,105,180,.15);
+
+
+    box-shadow:
+
+
+    0 0 30px rgba(255,105,180,.8);
+
+
+    animation:photoAppear 2s ease;
+
+
+}
+
+
+
+.main-photo p{
+
+
+    margin-top:20px;
+
+
+    font-family:'Great Vibes',cursive;
+
+
+    font-size:38px;
+
+
+    color:#ffb6d9;
+
+
+    text-shadow:
+
+    0 0 15px pink;
+
+
+}
+
+
+
+@keyframes photoAppear{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+/* LEPSZA WIDOCZNOŚĆ TYTUŁÓW SEKCJI */
+
+.story h3,
+.memories-section h3,
+.milestones h3 {
+
+    color:#ff8fc7;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    text-shadow:
+
+    0 0 10px #000,
+
+    0 0 20px #ff69b4,
+
+    0 0 35px rgba(255,105,180,.8);
+
+}
+
+
+
+.story h2,
+.memories-section h2,
+.milestones h2 {
+
+
+    color:#ffffff;
+
+
+    text-shadow:
+
+
+    0 0 10px #000,
+
+
+    0 0 25px rgba(255,105,180,.9);
+
+
+
+}
+
+
+
+
+.story-text p{
+
+
+    color:#fff0f7;
+
+
+    text-shadow:
+
+
+    0 2px 8px #000,
+
+
+    0 0 15px rgba(255,105,180,.5);
+
+
+
+}
+
+/* CYTAT PO KAMIENIACH MILOWYCH */
+
+
+.love-quote{
+
+    margin-top:130px;
+
+    padding:60px 20px;
+
+    text-align:center;
+
+}
+
+
+
+.love-quote p{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    line-height:1.5;
+
+    color:#ffe6f2;
+
+
+    text-shadow:
+
+    0 0 15px #000,
+
+    0 0 25px #ff69b4,
+
+    0 0 40px rgba(255,105,180,.8);
+
+
+}
+
+
+
+.love-quote span{
+
+
+    display:block;
+
+
+    margin-top:35px;
+
+
+    font-family:'Playfair Display',serif;
+
+
+    font-size:35px;
+
+
+    color:#ffb6d9;
+
+
+    text-shadow:
+
+
+    0 0 20px pink;
+
+
+
+}
+
+
+
+@media(max-width:700px){
+
+
+.love-quote p{
+
+
+font-size:38px;
+
+
+}
+
+
+.love-quote span{
+
+
+font-size:28px;
+
+
+}
+
+
+}
+
+.our-word{
+
+    margin-top:25px;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    color:#ff69b4;
+
+
+    text-shadow:
+
+    0 0 20px pink,
+
+    0 0 40px rgba(255,105,180,.8);
+
+}
+
+
+/* =====================
+NASZA PIOSENKA
+===================== */
+
+
+.song-section{
+
+    margin-top:120px;
+
+    padding:80px 20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:100%;
+
+}
+
+
+
+.song-section h3{
+
+
+    font-family:'Great Vibes',cursive;
+
+
+    font-size:60px;
+
+
+    color:#ff9dcc;
+
+
+    text-shadow:
+
+
+    0 0 20px pink;
+
+
+}
+
+
+
+.song-section h2{
+
+
+    font-family:'Great Vibes',cursive;
+
+
+    font-size:65px;
+
+
+    color:white;
+
+
+    text-shadow:
+
+
+    0 0 25px rgba(255,105,180,.9);
+
+
+}
+
+
+
+
+.song-text{
+
+
+    color:#ffe6f2;
+
+
+    font-size:22px;
+
+
+    line-height:1.8;
+
+
+    margin:40px auto;
+
+
+}
+
+
+
+
+
+.spotify-button{
+
+
+    display:inline-block;
+
+
+    padding:18px 45px;
+
+
+    border-radius:50px;
+
+
+    text-decoration:none;
+
+
+    color:white;
+
+
+    font-size:20px;
+
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    #ff69b4,
+
+    #ff1493
+
+    );
+
+
+    box-shadow:
+
+
+    0 0 30px pink;
+
+
+    transition:.4s;
+
+
+}
+
+
+
+
+.spotify-button:hover{
+
+
+    transform:scale(1.08);
+
+
+    box-shadow:
+
+
+    0 0 50px #ff69b4;
+
+
+}
+
+/* =====================
+MUZYKA
+===================== */
+
+
+.music-card{
+
+    width:min(90%,420px);
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+
+    background:
+
+    linear-gradient(
+
+    145deg,
+
+    rgba(255,105,180,.25),
+
+    rgba(0,0,0,.7)
+
+    );
+
+
+    border-radius:30px;
+
+
+    border:1px solid rgba(255,182,217,.3);
+
+
+    box-shadow:
+
+    0 0 50px rgba(255,105,180,.3);
+
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+
+
+
+.vinyl{
+
+
+width:160px;
+
+
+height:160px;
+
+
+    margin:0 auto 40px;
+
+
+    border-radius:50%;
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle,
+
+    #ff69b4 0 12%,
+
+    #111 13% 20%,
+
+    #050505 21% 100%
+
+    );
+
+
+    box-shadow:
+
+
+    0 0 40px rgba(255,105,180,.7);
+
+
+    animation:spin 6s linear infinite;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+
+}
+
+
+
+
+
+.vinyl-center{
+
+
+    width:45px;
+
+    height:45px;
+
+
+    background:#ff69b4;
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    margin:auto;
+
+
+    position:relative;
+
+
+    top:57px;
+
+
+    font-size:20px;
+
+
+}
+
+
+
+@keyframes spin{
+
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+
+}
+
+
+
+.music-card h3{
+
+
+    font-family:'Great Vibes',cursive;
+
+
+    font-size:45px;
+
+
+    color:#ff9dcc;
+
+
+}
+
+
+
+.music-card h2{
+
+
+    font-family:'Great Vibes',cursive;
+
+
+    font-size:40px;
+
+
+    color:white;
+
+
+}
+
+
+
+.music-card p{
+
+
+    color:#ffe6f2;
+
+
+    font-size:20px;
+
+
+    line-height:1.8;
+
+
+}
+
+/* DELIKATNE PRZERWY */
+
+
+.story > section,
+.love-quote,
+.song-section,
+.memories-section,
+.milestones{
+
+
+    position:relative;
+
+}
+
+
+
+.story > section::before,
+.love-quote::before,
+.song-section::before,
+.memories-section::before,
+.milestones::before{
+
+
+content:"";
+
+display:block;
+
+width:150px;
+
+height:2px;
+
+margin:0 auto 80px;
+
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+#ff69b4,
+
+transparent
+
+);
+
+
+box-shadow:0 0 15px pink;
+
+
+}
+
+
+
+/* POPRAWKA POZYCJI MUZYKI */
+
+.song-section{
+
+    width:100% !important;
+
+    display:flex !important;
+
+    justify-content:center !important;
+
+    align-items:center !important;
+
+    flex-direction:column !important;
+
+    text-align:center !important;
+
+}
+
+
+.music-card{
+
+    position:relative !important;
+
+    left:auto !important;
+
+    right:auto !important;
+
+    margin-left:auto !important;
+
+    margin-right:auto !important;
+
+    display:flex !important;
+
+    flex-direction:column !important;
+
+    align-items:center !important;
+
+    justify-content:center !important;
+
+}
+
+
+.vinyl{
+
+    position:relative !important;
+
+    left:auto !important;
+
+    right:auto !important;
+
+    margin:0 auto 40px auto !important;
+
+}
+
+/* =====================
+LIST DLA KINGI
+===================== */
+
+
+
+
+
+
+.letter-section h3{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:60px;
+
+
+color:#ff9dcc;
+
+
+text-shadow:0 0 20px pink;
+
+
+}
+
+
+
+.letter-section h2{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:55px;
+
+
+color:white;
+
+
+}
+
+
+
+
+
+
+
+
+.envelope:hover{
+
+
+transform:translateY(-10px);
+
+
+}
+
+
+
+/* NOWA ANIMACJA LISTU */
+
+
+.envelope{
+
+    width:240px;
+
+    height:160px;
+
+    background:linear-gradient(
+
+    135deg,
+
+    #ff69b4,
+
+    #ff1493
+
+    );
+
+
+    margin:70px auto;
+
+
+    border-radius:15px;
+
+
+    position:relative;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 0 40px pink;
+
+
+}
+
+
+.envelope{
+
+    width:260px;
+
+    height:180px;
+
+    background:linear-gradient(
+        135deg,
+        #ff69b4,
+        #ff1493
+    );
+
+    margin:80px auto;
+
+    border-radius:20px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 0 40px rgba(255,105,180,.8);
+
+}
+
+
+
+.flap{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:0;
+
+    border-left:130px solid transparent;
+
+    border-right:130px solid transparent;
+
+    border-top:90px solid #ff8fc7;
+
+    transform-origin:top;
+
+    transition:1s;
+
+    z-index:3;
+
+}
+
+
+
+
+
+
+
+
+
+
+.envelope.open .flap{
+
+    transform:rotateX(180deg);
+
+}
+
+
+
+.envelope.open .letter-paper{
+
+    top:-420px;
+
+    height:600px;
+
+}
+
+
+.envelope.open .flap{
+
+
+    transform:rotateX(180deg);
+
+
+}
+
+
+
+
+
+.envelope.open .letter-paper{
+
+
+    height:500px;
+
+
+    top:-350px;
+
+
+}
+
+
+
+
+
+
+
+.envelope.open .letter-paper{
+
+
+transform:translateY(-90px);
+
+
+}
+
+
+
+/* LIST DLA KINGI NOWA WERSJA */
+
+
+.envelope{
+
+    width:260px;
+
+    height:170px;
+
+    margin:80px auto;
+
+    background:linear-gradient(
+        135deg,
+        #ff69b4,
+        #ff1493
+    );
+
+    border-radius:20px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    box-shadow:0 0 40px pink;
+
+}
+
+
+
+.envelope::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:0;
+
+    border-left:130px solid transparent;
+
+    border-right:130px solid transparent;
+
+    border-top:90px solid #ff8fc7;
+
+    transition:1s;
+
+    transform-origin:top;
+
+}
+
+
+
+.letter{
+
+    position:absolute;
+
+    left:20px;
+
+    bottom:20px;
+
+    width:220px;
+
+    height:80px;
+
+    background:#fff5fa;
+
+    color:#541633;
+
+    border-radius:10px;
+
+    padding:20px;
+
+    overflow:hidden;
+
+    transition:1.5s;
+
+    z-index:2;
+
+    font-family:'Playfair Display',serif;
+
+}
+
+
+
+.letter h4{
+
+    margin-top:0;
+
+}
+
+
+
+.envelope.open::before{
+
+    transform:rotateX(180deg);
+
+}
+
+
+
+.envelope.open .letter{
+
+    height:500px;
+
+    bottom:120px;
+
+}
+
+
+
+.click-text{
+
+    color:#ffd6eb;
+
+    text-align:center;
+
+    font-size:20px;
+
+}
+
+
+
+
+
+@media(max-width:700px){
+
+
+.memories{
+
+
+grid-template-columns:1fr;
+
+}
+
+
+.memories-section h2{
+
+font-size:45px;
+
+}
+
+
+.memory img{
+
+width:90%;
+
+}
+
+
+}
+
+
+.days{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+.days span{
+
+    display:block;
+
+    font-size:110px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    text-shadow:
+    0 0 20px #ff69b4,
+    0 0 40px #ff69b4;
+
+}
+
+.days small{
+
+    font-size:24px;
+
+    letter-spacing:8px;
+
+    color:#ffc8e0;
+
+    text-transform:uppercase;
+
+}
+
+
+
+.bottom-counter{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.card{
+
+    width:150px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    background:rgba(0,0,0,.45);
+
+    border:1px solid rgba(255,170,210,.35);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:0 0 30px rgba(255,105,180,.25);
+
+    transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 0 40px rgba(255,105,180,.45);
+
+}
+
+
+
+.card span{
+
+    display:block;
+
+    font-size:48px;
+
+    color:white;
+
+    text-shadow:0 0 15px #ff69b4;
+
+}
+
+
+
+.card small{
+
+    color:#ffd3e8;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.places{
+
+    padding:120px 20px;
+
+    text-align:center;
+
+}
+
+.places h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:58px;
+
+    color:#ffb6d9;
+
+    margin-bottom:60px;
+
+}
+
+.places-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+
+    gap:30px;
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+.place-card{
+
+    background:rgba(0,0,0,.45);
+
+    border:1px solid rgba(255,182,193,.3);
+
+    border-radius:30px;
+
+    backdrop-filter:blur(10px);
+
+    padding:35px;
+
+    transition:.35s;
+
+}
+
+.place-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 35px rgba(255,105,180,.35);
+
+}
+
+.place-card span{
+
+    font-size:55px;
+
+}
+
+.place-card h3{
+
+    margin:20px 0;
+
+    color:#fff;
+
+}
+
+.place-card p{
+
+    color:#ffd6eb;
+
+    line-height:1.8;
+
+}
+
+.place-card a{
+
+    display:inline-block;
+
+    margin-top:25px;
+
+    padding:12px 24px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    background:#ff4fa2;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.place-card a:hover{
+
+    background:#ff2f8f;
+
+}
+
+.words-section{
+
+    padding:120px 20px;
+
+    text-align:center;
+
+}
+
+
+.words-section h2{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:60px;
+
+    color:#ffb6d9;
+
+    text-shadow:0 0 20px #ff69b4;
+
+}
+
+
+.words-subtitle{
+
+    color:#ffe0ef;
+
+    font-size:20px;
+
+    margin-bottom:60px;
+
+}
+
+
+
+.words-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:35px;
+
+}
+
+
+
+.quote-card{
+
+    width:280px;
+
+    padding:35px;
+
+    border-radius:30px;
+
+    background:rgba(0,0,0,.45);
+
+    border:1px solid rgba(255,170,210,.35);
+
+    backdrop-filter:blur(12px);
+
+    transition:.4s;
+
+}
+
+
+
+.quote-card:hover{
+
+    transform:translateY(-10px) rotate(1deg);
+
+    box-shadow:0 0 40px rgba(255,105,180,.4);
+
+}
+
+
+
+.quote-card span{
+
+    font-size:45px;
+
+}
+
+
+
+.quote-card p{
+
+    color:#fff;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    font-style:italic;
+
+    margin-top:25px;
+
+}
+
+/* ✨ Animacje pojawiania */
+
+.hidden-section{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s ease;
+
+}
+
+
+.hidden-section.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+/* delikatne wejście kart */
+
+.place-card,
+.moment-card,
+.quote-card,
+.music-card{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:0.8s ease;
+
+}
+
+
+.show-card{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+@media(max-width:600px){
+
+
+.login-screen h1{
+
+font-size:45px;
+
+}
+
+
+
+.big-heart{
+
+font-size:70px;
+
+}
+
+
+
+.keyboard{
+
+
+grid-template-columns:repeat(3,60px);
+
+
+}
+
+
+
+.history-box h1{
+
+font-size:55px;
+
+}
+
+
+
+.quote{
+
+
+font-size:30px;
+
+
+}
+
+
+
+.main-days span{
+
+
+font-size:85px;
+
+
+}
+
+
+
+.small-counter{
+
+
+gap:25px;
+
+
+}
+
+
+
+.small-counter strong{
+
+
+font-size:35px;
+
+
+}
+
+
+
+.story h2{
+
+font-size:50px;
+
+}
+
+
+
+.memories img{
+
+
+width:90%;
+
+
+}
+
+
+}
